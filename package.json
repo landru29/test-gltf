@@ -1,0 +1,16 @@
+{
+  "name": "map-3d-app",
+  "version": "1.0.0",
+  "description": "Carte MapLibre avec modèle 3D via Three.js",
+  "main": "app.js",
+  "scripts": {
+  "dev": "vite"
+  },
+  "dependencies": {
+    "maplibre-gl": "^5.14.0",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

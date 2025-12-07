@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Add a 3D model using three.js</title>
+    <meta property="og:description" content="Use a custom style layer with three.js to add a 3D model to the map." />
+    <meta charset='utf-8'>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel='stylesheet' href='https://unpkg.com/maplibre-gl@5.14.0/dist/maplibre-gl.css' />
+    <script src='https://unpkg.com/maplibre-gl@5.14.0/dist/maplibre-gl.js'></script>
+    <style>
+        body { margin: 0; padding: 0; }
+        html, body, #map { height: 100%; }
+    </style>
+</head>
+<body>
+<!-- importmap supprimé, modules gérés via npm -->
+<div id="map"></div>
+<div style="position:absolute;top:10px;left:10px;z-index:10;background:white;padding:8px;border-radius:4px;">
+    <input type="file" id="gltfInput" accept=".gltf,.glb" style="display:none" />
+    <button id="loadGltfBtn">Charger un modèle GLTF</button>
+</div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
